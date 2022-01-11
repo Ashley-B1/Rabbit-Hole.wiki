@@ -21,14 +21,28 @@ Rabbit Hole is a website for bootcamp and Software Engineer students who are in 
 * Logged in users can edit and delete their own comments.
 * All users can view comments.
 
-5. RH Feed
+## 5. RH Feed
 * Logged in users will see 5 of the most updated posts by other users.
 * The feed will be constantly updated
 * All users can see how many users have fauxliked a fauxtweet or fauxcomment.
 
-6. FauxTags
-Logged in users can add fauxtags to their fauxtweets.
-All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
+## 6. RH Categories
+* Frontend
+* * HTML
+* * CSS
+* * Javascript
+* Backend
+* * postGres
+* * Sequelize
+* * mySQL
+* * Postbird
+* * Express
+* Wellbeing
+* * Destress tips
+* * Good places to eat/visit in their area
+* * Pet pictures
+
+
 
 7. Production README
 Brief explanation of what the app is and does.
