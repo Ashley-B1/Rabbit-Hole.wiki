@@ -10,7 +10,13 @@ Rabbit Hole is a website for bootcamp and Software Engineer students who are in 
 * Logged in users can post Tips/Stories (multi-line)
 * Users can also comment on all posts
 
-2. Hosting on Heroku
+## 2. Posts
+## Users can post questions, tips, and more on their feed!
+* Logged in users can create posts (stories, tips, fun places to hang out, etc.).
+* Logged in users can delete their own posts and comments
+* Logged in users can update their posts
+* Logged in users can read their posts and other people's (friends) posts.
+
 
 ## 3. RH Likes
 * Logged in users can post likes on other user posts.
@@ -26,25 +32,24 @@ Rabbit Hole is a website for bootcamp and Software Engineer students who are in 
 * The feed will be constantly updated
 * All users can see how many users have fauxliked a fauxtweet or fauxcomment.
 
-## 6. RH Categories
+## 7. RH Categories
 * Frontend
-* * HTML
-* * CSS
-* * Javascript
+ * HTML
+ * CSS
+ * Javascript
 * Backend
-* * postGres
-* * Sequelize
-* * mySQL
-* * Postbird
-* * Express
+ * postGres
+ * Sequelize
+ * mySQL
+ * Postbird
+ * Express
 * Wellbeing
-* * Destress tips
-* * Good places to eat/visit in their area
-* * Pet pictures
+ * Destress tips
+ * Good places to eat/visit in their area
+ * Pet pictures 
 
 
-
-7. Production README
+## 8. Production README
 Brief explanation of what the app is and does.
 How to start development environment
 Technologies used
@@ -54,7 +59,7 @@ Discussion of two features that show off the team's technical abilities
 Discussion of both challenges faced and the way the team solved them
 Code snippets to highlight the best code
 
-8. Bonus Features
+## 8. Bonus Features
 Display a list of recent commonly used fauxtags.
 Users can search for other users to view all of their fauxtweets.
 
