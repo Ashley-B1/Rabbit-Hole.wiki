@@ -34,19 +34,19 @@ Rabbit Hole is a website for bootcamp and Software Engineer students who are in 
 
 ## 7. RH Categories
 * Frontend
- * HTML
- * CSS
- * Javascript
+  * HTML
+  * CSS
+  * Javascript
 * Backend
- * postGres
- * Sequelize
- * mySQL
- * Postbird
- * Express
+  * postGres
+  * Sequelize
+  * mySQL
+  * Postbird
+  * Express
 * Wellbeing
- * Destress tips
- * Good places to eat/visit in their area
- * Pet pictures 
+  * Destress tips
+  * Good places to eat/visit in their area
+  * Pet pictures 
 
 
 ## 8. Production README
