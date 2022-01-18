@@ -36,7 +36,7 @@ Routes:
 * POST /posts: submits a new post to the feed
 
 ## /users/:id
-Display all the posts of this user
+* Display all the posts of this user
 
 Routes:
 * GET /users/:id : display all the posts of user
