@@ -7,7 +7,7 @@
 
 Routes:
 * GET /: Display the five most recent posts and their likes
-* POST /posts/:id: Authorized user can edit their post
+* POST /posts/:id : Authorized user can edit their post
 * DELETE /posts/:id  : Authorized user can delete their post
 * POST /posts/:id/likes
 * DELETE /posts/:id/likes
@@ -39,7 +39,7 @@ Routes:
 Display all the posts of this user
 
 Routes:
-* GET /users/:id: display all the posts of user
+* GET /users/:id : display all the posts of user
 
 ## /posts/:id
 * A page that display a specific post with the id
@@ -48,13 +48,13 @@ Routes:
 * All logged in users can like this post, and leave comments on this page(post)
 
 Routes:
-* GET /posts/:id: Display details of the post with the id, also display the comments of this post
-* PUT/PATCH /posts/:id: Authorized user can edit this post
-* DELETE /posts/:id: Authorized user can delete this post
+* GET /posts/:id : Display details of the post with the id, also display the comments of this post
+* PUT/PATCH /posts/:id : Authorized user can edit this post
+* DELETE /posts/:id : Authorized user can delete this post
 
 * POST /posts/:id/comments: logged in users can leave comments 
-* PUT/PATCH /posts/:id/comments/:id: Authorized user can edit their comment
-* DELETE /comments/:id: Authorized user can delete their own comments
+* PUT/PATCH /posts/:id/comments/:id : Authorized user can edit their comment
+* DELETE /comments/:id : Authorized user can delete their own comments
 
 * POST /posts/:id/likes
 * DELETE /posts/:id/likes
