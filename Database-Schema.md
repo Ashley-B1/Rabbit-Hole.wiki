@@ -48,7 +48,7 @@
 * ( userId ) references Users.id
 * ( postId ) references Posts.id
 
-## UserFollows
+## Follows
 | Column Name  | Data Type | Details |
 | -------- | -------- | -------- |
 | id | integer  | PK |
