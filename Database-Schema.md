@@ -36,7 +36,7 @@
 * ( userId ) references Users.id
 * ( postId ) references Posts.id
 
-## PostLikes (Join table between Posts and Users)
+## PostLikes 
 | Column Name  | Data Type | Details |
 | -------- | -------- | -------- |
 | id | integer  | PK |
