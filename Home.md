@@ -17,7 +17,6 @@ Rabbit Hole is a website for bootcamp and Software Engineer students who are in 
 * Logged in users can update their posts
 * Logged in users can read their posts and other people's (friends) posts.
 
-
 ## 3. RH Likes
 * Logged in users can post likes on other user posts.
 * Logged in users can revoke their own likes.
@@ -30,26 +29,9 @@ Rabbit Hole is a website for bootcamp and Software Engineer students who are in 
 ## 5. RH Feed
 * Logged in users will see 5 of the most updated posts by other users.
 * The feed will be constantly updated
-* All users can see how many users have fauxliked a fauxtweet or fauxcomment.
+* All users can see how many users have liked a post.
 
-## 7. RH Categories
-* Frontend
-  * HTML
-  * CSS
-  * Javascript
-* Backend
-  * postGres
-  * Sequelize
-  * mySQL
-  * Postbird
-  * Express
-* Wellbeing
-  * Destress tips
-  * Good places to eat/visit in their area
-  * Pet pictures 
-
-
-## 8. Production README
+## 6. Production README
 Brief explanation of what the app is and does.
 How to start development environment
 Technologies used
@@ -58,8 +40,4 @@ Link to Wiki docs
 Discussion of two features that show off the team's technical abilities
 Discussion of both challenges faced and the way the team solved them
 Code snippets to highlight the best code
-
-## 8. Bonus Features
-Display a list of recent commonly used fauxtags.
-Users can search for other users to view all of their fauxtweets.
 
