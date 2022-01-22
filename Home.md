@@ -17,21 +17,17 @@ Rabbit Hole is a website for bootcamp and Software Engineer students who are in 
 * Logged in users can update their posts
 * Logged in users can read their posts and other people's (friends) posts.
 
-## 3. RH Likes
-* Logged in users can post likes on other user posts.
-* Logged in users can revoke their own likes.
-
-## 4. RH Comments
+## 3. Comments
 * Logged in users can post comments on posts.
 * Logged in users can edit and delete their own comments.
 * All users can view comments.
 
-## 5. RH Feed
+## 4. Feed
 * Logged in users will see 5 of the most updated posts by other users.
 * The feed will be constantly updated
 * All users can see how many users have liked a post.
 
-## 6. Production README
+## 5. Production README
 Brief explanation of what the app is and does.
 How to start development environment
 Technologies used
